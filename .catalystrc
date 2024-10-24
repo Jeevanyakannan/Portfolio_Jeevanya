@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 1,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "10326000000007075",
+      "name": "Jeevanya-Portfolio",
+      "domain": {
+        "id": "50022698125",
+        "name": "jeevanya-portfolio-60033498449.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "60033498449",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}
